@@ -1,0 +1,65 @@
+# ============================================
+# PROYECTO 2 - UNIIE
+# Archivos y carpetas excluidos del repositorio
+# ============================================
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.log
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+.virtualenv
+
+# Archivos de IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de datos sensibles
+*.xlsx
+*.xls
+*.csv
+!LinksEjemplos.xlsx  # Excepción: mantener archivo de ejemplo
+
+# PDFs descargados
+/data/pdfs/
+*.pdf
+!docs/*.pdf  # Excepción: mantener documentación
+
+# Archivos de salida
+outputs/
+resultados/
+PDFS_CORREOS.csv
+RESULTADOS_CORREOS.xlsx
+
+# Archivos de control
+rango.txt
+
+# Bitácoras estudiantiles (información personal)
+/students/*.pdf
+/students/*.docx
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos grandes (>100MB)
+*.zip
+*.rar
+*.tar.gz
+
+# Credenciales y configuración local
+.env
+config_local.py
+secrets.json

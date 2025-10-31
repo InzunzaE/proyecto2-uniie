@@ -1,0 +1,22 @@
+# ============================================
+# PROYECTO 2 - UNIIE
+# Dependencias de Python
+# ============================================
+
+# Manipulación de datos
+pandas==2.2.2
+openpyxl==3.1.2
+
+# Web Scraping
+selenium==4.15.2
+webdriver-manager==4.0.1
+urllib3==2.1.0
+
+# Descarga de archivos
+requests==2.31.0
+
+# Procesamiento de PDFs
+PyMuPDF==1.23.8
+
+# Utilidades
+tqdm==4.66.4
